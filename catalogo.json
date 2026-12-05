@@ -9620,34 +9620,6 @@
     "disponible": true
   },
   {
-    "id": 363,
-    "titulo": "Teoría de administración de las organizaciones",
-    "subtitulo": "",
-    "autor": "Solanas, Ricardo",
-    "autores_secundarios": [
-      "Pienovi, Aroldo A."
-    ],
-    "editorial": "Contabilidad Moderna",
-    "lugar": "Buenos Aires",
-    "anio": "1977",
-    "isbn": "",
-    "descripcion": "385 p.",
-    "temas": [
-      "ADMINISTRACION",
-      "ADMINISTRACION Y ORGANIZACION",
-      "ESCUELAS DE LA ADMINISTRACION",
-      "ORGANIZACION",
-      "PLANIFICACION",
-      "TOMA DE DECISIONES"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "000136",
-      "000136"
-    ],
-    "disponible": true
-  },
-  {
     "id": 364,
     "titulo": "Administración",
     "subtitulo": "una perspectiva global",
@@ -9767,29 +9739,6 @@
     "disponible": true
   },
   {
-    "id": 368,
-    "titulo": "Nociones de salud pública",
-    "subtitulo": "",
-    "autor": "Martínez Hernandez, Juan",
-    "autores_secundarios": [],
-    "editorial": "Díaz de Santos",
-    "lugar": "Madrid",
-    "anio": "2003",
-    "isbn": "84-7978-562-4",
-    "descripcion": "351 p.",
-    "temas": [
-      "ENFERMEDADES",
-      "ENFERMEDADES CRONICAS",
-      "ENFERMEDADES INFECCIOSAS",
-      "EPIDEMIOLOGIA",
-      "MEDICINA Y SALUD",
-      "SALUD PUBLICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 369,
     "titulo": "Biología de los microorganismos",
     "subtitulo": "",
@@ -9815,28 +9764,6 @@
       "002818",
       "002818"
     ],
-    "disponible": true
-  },
-  {
-    "id": 370,
-    "titulo": "Manual de diagnósticos de enfermería",
-    "subtitulo": "",
-    "autor": "Gordon, Marjory",
-    "autores_secundarios": [],
-    "editorial": "Mc Graw Hill",
-    "lugar": "Madrid",
-    "anio": "2007",
-    "isbn": "978-84-481-6063-0",
-    "descripcion": "400 p.",
-    "temas": [
-      "DIAGNOSTICO",
-      "ENFERMERIA",
-      "MEDICINA Y SALUD",
-      "PROCESO DE ENFERMERIA",
-      "SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -9874,34 +9801,6 @@
       "002233",
       "002233"
     ],
-    "disponible": true
-  },
-  {
-    "id": 372,
-    "titulo": "Medio ambiente y desarrollo",
-    "subtitulo": "manual de gestión de los recursos en función del medio ambiente",
-    "autor": "Seoánez Calvo, Mariano",
-    "autores_secundarios": [
-      "Aguado, Irene Angulo",
-      "Berrocal del Brío, Manuel",
-      "Chacón Auge, Alejandro"
-    ],
-    "editorial": "Mundi-Prensa",
-    "lugar": "Madrid",
-    "anio": "1998",
-    "isbn": "84-7114-748-3",
-    "descripcion": "592 p.",
-    "temas": [
-      "CONTAMINACION",
-      "DESARROLLO FORESTAL",
-      "ECOLOGIA",
-      "GESTION DEL MEDIO AMBIENTE",
-      "MEDIO AMBIENTE NATURAL",
-      "POLITICA DEL MEDIO AMBIENTE",
-      "RECURSOS NATURALES"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -10652,9 +10551,15 @@
     "isbn": "9789507313813",
     "descripcion": "142 p.",
     "temas": [
+      "ALIENACION",
+      "INCOMUNICACION",
       "LITERATURA",
       "LITERATURA ARGENTINA",
-      "NOVELAS"
+      "NOVELA EXISTENCIALISTA",
+      "NOVELA PSICOLOGICA",
+      "NOVELAS",
+      "OBSESION",
+      "SOLEDAD"
     ],
     "sede": "CENT 11",
     "inventarios": [
@@ -10739,31 +10644,6 @@
     "inventarios": [
       "002881",
       "002881"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 402,
-    "titulo": "Paren las rotativas",
-    "subtitulo": "diarios, revistas y periodistas 1920-1969",
-    "autor": "Ulanovsky, Carlos",
-    "autores_secundarios": [],
-    "editorial": "Emecé",
-    "lugar": "Buenos Aires",
-    "anio": "2005",
-    "isbn": "950-04-2670-6",
-    "descripcion": "315 p.",
-    "temas": [
-      "COMUNICACION",
-      "HISTORIA",
-      "MEDIOS DE COMUNICACION",
-      "PERIODICOS",
-      "PRENSA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "002875",
-      "002875"
     ],
     "disponible": true
   },
@@ -12409,26 +12289,6 @@
     "disponible": true
   },
   {
-    "id": 461,
-    "titulo": "Las buenas conciencias",
-    "subtitulo": "",
-    "autor": "Fuentes, Carlos",
-    "autores_secundarios": [],
-    "editorial": "Fondo de Cultura Económica",
-    "lugar": "México",
-    "anio": "1988",
-    "isbn": "9505570236",
-    "descripcion": "192 p.",
-    "temas": [
-      "LITERATURA",
-      "LITERATURA PANAMENA",
-      "NOVELAS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 462,
     "titulo": "Antes de Adán",
     "subtitulo": "",
@@ -12522,28 +12382,6 @@
       "002768",
       "002768"
     ],
-    "disponible": true
-  },
-  {
-    "id": 466,
-    "titulo": "Las nuevas sectas",
-    "subtitulo": "",
-    "autor": "Woodrow, Alain",
-    "autores_secundarios": [
-      "Garzón del Camino, Aurelio"
-    ],
-    "editorial": "Fondo de Cultura Económica",
-    "lugar": "México",
-    "anio": "1988",
-    "isbn": "9505570279",
-    "descripcion": "241 p.",
-    "temas": [
-      "4",
-      "RELIGION",
-      "SECTAS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -12707,29 +12545,6 @@
     "disponible": true
   },
   {
-    "id": 473,
-    "titulo": "Taller contable administrativo I",
-    "subtitulo": "sistematización administrativa contable práctica contable o gabinete de contabilidad",
-    "autor": "Chibli, Yammal",
-    "autores_secundarios": [],
-    "editorial": "el autor",
-    "lugar": "Córdoba",
-    "anio": "1995",
-    "isbn": "950-43-4680-4",
-    "descripcion": "210 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "CONTABILIDAD",
-      "CUENTAS",
-      "ESTADOS FINANCIEROS",
-      "REMUNERACIONES",
-      "SOCIEDADES"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 474,
     "titulo": "Contabilidad III",
     "subtitulo": "",
@@ -12816,57 +12631,6 @@
     "disponible": true
   },
   {
-    "id": 477,
-    "titulo": "Educación cívica",
-    "subtitulo": "segundo año",
-    "autor": "Delfino, Jorge Raúl",
-    "autores_secundarios": [
-      "González, Virgilio H.",
-      "Tejerina, Jesús S."
-    ],
-    "editorial": "Plus Ultra",
-    "lugar": "Buenos Aires",
-    "anio": "1984",
-    "isbn": "950-21-0612-1",
-    "descripcion": "165 p.",
-    "temas": [
-      "DEMOCRACIA",
-      "ESTADO",
-      "PODER EJECUTIVO",
-      "PODER JUDICIAL",
-      "PODER LEGISLATIVO",
-      "POLITICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
-    "id": 478,
-    "titulo": "Educación cívica",
-    "subtitulo": "primer año",
-    "autor": "Delfino, Jorge Raúl",
-    "autores_secundarios": [
-      "González, Virgilio H.",
-      "Tejerina, Jesús S."
-    ],
-    "editorial": "Plus Ultra",
-    "lugar": "Buenos Aires",
-    "anio": "1984",
-    "isbn": "950-21-0611-3",
-    "descripcion": "124 p.",
-    "temas": [
-      "ESTADO",
-      "PODER EJECUTIVO",
-      "PODER JUDICIAL",
-      "PODER LEGISLATIVO",
-      "POLITICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 479,
     "titulo": "Diccionario de política",
     "subtitulo": "l-z",
@@ -12945,27 +12709,6 @@
       "001831",
       "001831"
     ],
-    "disponible": true
-  },
-  {
-    "id": 482,
-    "titulo": "Educación para la salud",
-    "subtitulo": "",
-    "autor": "Vattuone, Lucy F. de",
-    "autores_secundarios": [],
-    "editorial": "El Ateneo",
-    "lugar": "Buenos Aires",
-    "anio": "1997",
-    "isbn": "950-02-7417-5",
-    "descripcion": "159 p.",
-    "temas": [
-      "BACTERIOLOGIA",
-      "ENFERMEDADES",
-      "MEDICINA Y SALUD",
-      "SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -13348,32 +13091,6 @@
     "disponible": true
   },
   {
-    "id": 497,
-    "titulo": "Química 3",
-    "subtitulo": "",
-    "autor": "De Biasioli, G. D. A.",
-    "autores_secundarios": [
-      "De Chandías, D. O. T.",
-      "De Weitz, C. D. S."
-    ],
-    "editorial": "Kapelusz",
-    "lugar": "Buenos Aires",
-    "anio": "1995",
-    "isbn": "950-13-2044-8",
-    "descripcion": "193 p.",
-    "temas": [
-      "AGUA",
-      "ATOMOS",
-      "ELEMENTOS",
-      "MATERIA",
-      "QUIMICA",
-      "QUIMICA INORGANICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 498,
     "titulo": "Física elemental",
     "subtitulo": "óptica-magnetismo-electricidad",
@@ -13401,55 +13118,6 @@
       "003028",
       "003028"
     ],
-    "disponible": true
-  },
-  {
-    "id": 499,
-    "titulo": "Educación cívica",
-    "subtitulo": "segundo curso",
-    "autor": "",
-    "autores_secundarios": [],
-    "editorial": "A-Z",
-    "lugar": "Buenos Aires",
-    "anio": "1995",
-    "isbn": "950-534-047-8",
-    "descripcion": "159 p.",
-    "temas": [
-      "DEMOCRACIA",
-      "ESTADO",
-      "PODER EJECUTIVO",
-      "PODER JUDICIAL",
-      "PODER LEGISLATIVO",
-      "POLITICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003032",
-      "003032"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 500,
-    "titulo": "Los antibióticos en el tratamiento de las infecciones respiratorias agudas en niños menores de cinco años",
-    "subtitulo": "",
-    "autor": "Organización Panamericana de la Salud",
-    "autores_secundarios": [],
-    "editorial": "OPS",
-    "lugar": "Washington, D.C.",
-    "anio": "1984",
-    "isbn": "",
-    "descripcion": "29 p.",
-    "temas": [
-      "ENFERMEDADES INFECCIOSAS",
-      "ENFERMEDADES RESPIRATORIAS",
-      "FARMACOLOGIA",
-      "MEDICAMENTOS",
-      "MEDICINA Y SALUD",
-      "SALUD INFANTIL"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -13555,9 +13223,7 @@
     "sede": "CENT 11",
     "inventarios": [
       "002829",
-      "002829",
-      "002830",
-      "002830"
+      "002829"
     ],
     "disponible": true
   },
@@ -13806,30 +13472,6 @@
     "disponible": true
   },
   {
-    "id": 514,
-    "titulo": "Administración en enfermería",
-    "subtitulo": "",
-    "autor": "Universidad Nacional de Córdoba",
-    "autores_secundarios": [],
-    "editorial": "la Universidad",
-    "lugar": "Córdoba",
-    "anio": "1993",
-    "isbn": "",
-    "descripcion": "254 p.",
-    "temas": [
-      "ADMINISTRACION",
-      "ENFERMERIA",
-      "GESTION",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003055",
-      "003055"
-    ],
-    "disponible": true
-  },
-  {
     "id": 515,
     "titulo": "Broncodilatadores y otros medicamentos para el tratamiento de las enfermedades asociadas con sibilancias en niños",
     "subtitulo": "",
@@ -13934,33 +13576,6 @@
     "inventarios": [
       "003056",
       "003056"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 519,
-    "titulo": "Enseñanza en enfermería",
-    "subtitulo": "",
-    "autor": "Fassi de Grenat, Derma",
-    "autores_secundarios": [
-      "Chiappero, Dominga Paulina",
-      "Rojo, María Delia"
-    ],
-    "editorial": "Universidad Nacional de Córdoba",
-    "lugar": "Córdoba",
-    "anio": "1996",
-    "isbn": "",
-    "descripcion": "266 p.",
-    "temas": [
-      "4",
-      "ENFERMERIA",
-      "FORMACION PROFESIONAL",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003057",
-      "003057"
     ],
     "disponible": true
   },
@@ -14151,28 +13766,6 @@
     "disponible": true
   },
   {
-    "id": 529,
-    "titulo": "Enfermería de alto riesgo",
-    "subtitulo": "",
-    "autor": "Universidad Nacional de Córdoba",
-    "autores_secundarios": [],
-    "editorial": "la Universidad",
-    "lugar": "Córdoba",
-    "anio": "1992",
-    "isbn": "",
-    "descripcion": "285 p.",
-    "temas": [
-      "ENFERMERIA",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "^lCENT 11^m614.253.5^nUNI^ddomicilio^gDonación",
-      "^lCENT 11^m614.253.5^nUNI^ddomicilio^gDonación"
-    ],
-    "disponible": true
-  },
-  {
     "id": 530,
     "titulo": "Enfermería de alto riesgo",
     "subtitulo": "",
@@ -14224,62 +13817,6 @@
     "inventarios": [
       "003061",
       "003061"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 532,
-    "titulo": "Administracion en enfermería",
-    "subtitulo": "",
-    "autor": "Universidad Nacional de Córdoba",
-    "autores_secundarios": [],
-    "editorial": "la Universidad",
-    "lugar": "Córdoba",
-    "anio": "",
-    "isbn": "",
-    "descripcion": "422 p.",
-    "temas": [
-      "4",
-      "ADMINISTRACION",
-      "ENFERMERIA",
-      "MEDICINA Y SALUD",
-      "ORGANIZACION",
-      "RECURSOS HUMANOS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003063",
-      "003063"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 533,
-    "titulo": "Administracion en enfermería",
-    "subtitulo": "",
-    "autor": "Universidad Nacional de Córdoba",
-    "autores_secundarios": [],
-    "editorial": "la Universidad",
-    "lugar": "Córdoba",
-    "anio": "",
-    "isbn": "",
-    "descripcion": "646 p.",
-    "temas": [
-      "4",
-      "ADMINISTRACION",
-      "CONTROL",
-      "DIRECCION",
-      "ENFERMERIA",
-      "EVALUACION DEL PERSONAL",
-      "LIDERAZGO",
-      "MEDICINA Y SALUD",
-      "RECURSOS HUMANOS",
-      "TOMA DE DECISIONES"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003064",
-      "003064"
     ],
     "disponible": true
   },
@@ -15587,8 +15124,6 @@
     ],
     "sede": "CENT 11",
     "inventarios": [
-      "002470",
-      "002470",
       "002471",
       "002471"
     ],
@@ -15687,63 +15222,6 @@
     "inventarios": [
       "001373",
       "001373"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 587,
-    "titulo": "Química general e inorgánica",
-    "subtitulo": "para cuarto año del bachillerato",
-    "autor": "De Biasioli, Gladys D. A.",
-    "autores_secundarios": [
-      "De Díaz Sarubbi, Beatriz B.",
-      "De Weitz, Catalina D. S."
-    ],
-    "editorial": "Kapelusz",
-    "lugar": "Buenos Aires",
-    "anio": "1981",
-    "isbn": "950-13-2036-7",
-    "descripcion": "521 p.",
-    "temas": [
-      "ACIDOS",
-      "ATOMOS",
-      "BASES",
-      "ELEMENTOS",
-      "QUIMICA",
-      "QUIMICA INORGANICA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003114",
-      "003114"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 588,
-    "titulo": "Introducción a la física 1",
-    "subtitulo": "",
-    "autor": "Maiztegui, Alberto P.",
-    "autores_secundarios": [
-      "Sabato, Jorge A."
-    ],
-    "editorial": "Kapelusz",
-    "lugar": "Buenos Aires",
-    "anio": "1991",
-    "isbn": "9501320421",
-    "descripcion": "458 p.",
-    "temas": [
-      "CINEMATICA",
-      "ENERGIA",
-      "FISICA",
-      "FLUIDOS HIDRAULICOS",
-      "GASES",
-      "TRANSMISION DE CALOR"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003087",
-      "003087"
     ],
     "disponible": true
   },
@@ -16714,26 +16192,6 @@
     "disponible": true
   },
   {
-    "id": 624,
-    "titulo": "Oficios terrestres",
-    "subtitulo": "",
-    "autor": "",
-    "autores_secundarios": [],
-    "editorial": "Universidad Nacional de La Plata",
-    "lugar": "La Plata",
-    "anio": "",
-    "isbn": "",
-    "descripcion": "209 p.",
-    "temas": [
-      "COMUNICACION",
-      "MEDIOS DE COMUNICACION",
-      "TELEVISION"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 625,
     "titulo": "Recursos naturales y ambientes en un mundo global",
     "subtitulo": "",
@@ -16807,52 +16265,6 @@
       "001784",
       "001784"
     ],
-    "disponible": true
-  },
-  {
-    "id": 628,
-    "titulo": "Atlas de anatomía humana",
-    "subtitulo": "",
-    "autor": "Crespo, Xavier",
-    "autores_secundarios": [
-      "Crespo, Xavier",
-      "Curell, Jordi",
-      "Curell, Nuria",
-      "Franco, José Antonio"
-    ],
-    "editorial": "THEMA",
-    "lugar": "Barcelona",
-    "anio": "1993",
-    "isbn": "9589261108",
-    "descripcion": "95 p.",
-    "temas": [
-      "ANATOMIA",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
-    "id": 629,
-    "titulo": "Geología física",
-    "subtitulo": "",
-    "autor": "Strahler, Arthur N.",
-    "autores_secundarios": [],
-    "editorial": "Omega",
-    "lugar": "Barcelona",
-    "anio": "2004",
-    "isbn": "8428207704",
-    "descripcion": "629 p.",
-    "temas": [
-      "GEOLOGIA",
-      "GLACIARES",
-      "MINERALES",
-      "ROCAS",
-      "TERREMOTOS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -17113,30 +16525,6 @@
     "inventarios": [
       "001703",
       "001703"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 639,
-    "titulo": "La república",
-    "subtitulo": "",
-    "autor": "Platón",
-    "autores_secundarios": [
-      "Albano, Sergio"
-    ],
-    "editorial": "Gradifco",
-    "lugar": "Buenos Aires",
-    "anio": "2007",
-    "isbn": "978-987-1093-63-2",
-    "descripcion": "478 p.",
-    "temas": [
-      "FILOSOFIA",
-      "FILOSOFIAS DE LA ANTIGUEDAD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003120",
-      "003120"
     ],
     "disponible": true
   },
@@ -18080,8 +17468,8 @@
     ],
     "sede": "CENT 11",
     "inventarios": [
-      "001123",
-      "001123"
+      "006634",
+      "006634"
     ],
     "disponible": true
   },
@@ -18205,32 +17593,6 @@
     "inventarios": [
       "002298",
       "002298"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 680,
-    "titulo": "Matemática moderna",
-    "subtitulo": "primer año del ciclo básico y del comercial",
-    "autor": "López, Antonio Roberto",
-    "autores_secundarios": [],
-    "editorial": "Stella",
-    "lugar": "Buenos Aires",
-    "anio": "1971",
-    "isbn": "",
-    "descripcion": "127 p.",
-    "temas": [
-      "ARITMETICA",
-      "GEOMETRIA",
-      "MATEMATICA",
-      "NUMEROS ENTEROS",
-      "NUMEROS RACIONALES",
-      "TEORIA DE CONJUNTOS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003139",
-      "003139"
     ],
     "disponible": true
   },
@@ -18424,14 +17786,14 @@
   },
   {
     "id": 688,
-    "titulo": "Contabilidad superior",
+    "titulo": "Contabilidad superior I",
     "subtitulo": "",
     "autor": "Fowler Newton, Enrique",
     "autores_secundarios": [],
     "editorial": "Contabilidad Moderna",
     "lugar": "Buenos Aires",
     "anio": "1984",
-    "isbn": "",
+    "isbn": "9505372361",
     "descripcion": "",
     "temas": [
       "ADMINISTRACION Y ORGANIZACION",
@@ -18847,28 +18209,6 @@
     "disponible": true
   },
   {
-    "id": 704,
-    "titulo": "Diccionario visual Clarín del cuerpo humano",
-    "subtitulo": "",
-    "autor": "",
-    "autores_secundarios": [],
-    "editorial": "Altea",
-    "lugar": "Madrid",
-    "anio": "1991",
-    "isbn": "",
-    "descripcion": "128 p.",
-    "temas": [
-      "ANATOMIA",
-      "ANIMALES",
-      "CUERPO HUMANO",
-      "FISIOLOGIA",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
-    "disponible": true
-  },
-  {
     "id": 705,
     "titulo": "Evaluación de proyectos",
     "subtitulo": "",
@@ -18892,36 +18232,6 @@
       "002276",
       "002276"
     ],
-    "disponible": true
-  },
-  {
-    "id": 706,
-    "titulo": "Manual teórico-práctico de investigación social",
-    "subtitulo": "apuntes preliminares",
-    "autor": "Mendicoa, Gloria Edel",
-    "autores_secundarios": [
-      "De Filippis, Irma",
-      "Martín, Lorena",
-      "Massad, Carlos",
-      "Mendicoa, Gloria Edel",
-      "Palacios, Luis",
-      "Veneranda, Luciana",
-      "Viskivichán, Isabel"
-    ],
-    "editorial": "Espacio",
-    "lugar": "Buenos Aires",
-    "anio": "2000",
-    "isbn": "950-802-074-1",
-    "descripcion": "168 p.",
-    "temas": [
-      "CIENCIA",
-      "CIENCIAS SOCIALES",
-      "INVESTIGACION CIENTIFICA",
-      "METODOLOGIA DE LA INVESTIGACION",
-      "RECOPILACION DE DATOS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [],
     "disponible": true
   },
   {
@@ -19016,9 +18326,15 @@
     "isbn": "",
     "descripcion": "239 p.",
     "temas": [
+      "ADULTERIO",
+      "CONFLICTOS",
       "LITERATURA",
       "LITERATURA ESTADOUNIDENSE",
-      "NOVELAS"
+      "MATRIMONIO",
+      "NOVELA DE AVENTURAS",
+      "NOVELA PSICOLOGICA",
+      "NOVELAS",
+      "SAFARIS"
     ],
     "sede": "CENT 11",
     "inventarios": [
@@ -19341,34 +18657,6 @@
     "disponible": true
   },
   {
-    "id": 722,
-    "titulo": "El valor de la enfermería en un mundo cambiante",
-    "subtitulo": "",
-    "autor": "",
-    "autores_secundarios": [
-      "Consejo Internacional de Enfermeras"
-    ],
-    "editorial": "CIE",
-    "lugar": "Ginebra",
-    "anio": "1994",
-    "isbn": "",
-    "descripcion": "53 p.",
-    "temas": [
-      "ENFERMERIA",
-      "FORMACION PROFESIONAL",
-      "GESTION",
-      "INVESTIGACION",
-      "LIDERAZGO",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003144",
-      "003144"
-    ],
-    "disponible": true
-  },
-  {
     "id": 723,
     "titulo": "Biología celular y molecular",
     "subtitulo": "",
@@ -19609,33 +18897,6 @@
     "inventarios": [
       "003150",
       "003150"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 732,
-    "titulo": "El ejecutivo eficaz",
-    "subtitulo": "",
-    "autor": "Drucker, Peter F.",
-    "autores_secundarios": [
-      "Laurora, Horacio"
-    ],
-    "editorial": "Sudamericana",
-    "lugar": "Buenos Aires",
-    "anio": "1969",
-    "isbn": "",
-    "descripcion": "188 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "DIRECCION",
-      "EFECTIVIDAD DE LA GESTION",
-      "RECURSOS HUMANOS",
-      "TOMA DE DECISIONES"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "^lBAJA ^m658.3^nDRU^dsala^gDonación",
-      "^lBAJA ^m658.3^nDRU^dsala^gDonación"
     ],
     "disponible": true
   },
@@ -20167,9 +19428,7 @@
     "sede": "CENT 11",
     "inventarios": [
       "002441",
-      "002441",
-      "002442",
-      "002442"
+      "002441"
     ],
     "disponible": true
   },
@@ -20419,8 +19678,6 @@
     ],
     "sede": "CENT 11",
     "inventarios": [
-      "001862",
-      "001862",
       "005070",
       "005070",
       "005071",
@@ -20782,34 +20039,6 @@
     "disponible": true
   },
   {
-    "id": 774,
-    "titulo": "La dirección de la pequeña empresa",
-    "subtitulo": "",
-    "autor": "Basil, Douglas C.",
-    "autores_secundarios": [
-      "Frischknecht, Federico"
-    ],
-    "editorial": "El Ateneo",
-    "lugar": "Buenos Aires",
-    "anio": "1979",
-    "isbn": "",
-    "descripcion": "134 p.",
-    "temas": [
-      "ADMINISTRACION DE EMPRESAS",
-      "ADMINISTRACION Y ORGANIZACION",
-      "COMUNICACION",
-      "CONTROL",
-      "DELEGACION",
-      "DIRECCION"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "000052",
-      "000052"
-    ],
-    "disponible": true
-  },
-  {
     "id": 775,
     "titulo": "Sistemas de información y control gerencial",
     "subtitulo": "",
@@ -20860,30 +20089,6 @@
     "inventarios": [
       "001367",
       "001367"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 777,
-    "titulo": "La gran empresa",
-    "subtitulo": "",
-    "autor": "Parkinson, C. Northcote",
-    "autores_secundarios": [],
-    "editorial": "Pomaire",
-    "lugar": "Santiago de Chile",
-    "anio": "1975",
-    "isbn": "84-286-0465-7",
-    "descripcion": "263 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "EMPRESAS",
-      "GOBIERNOS",
-      "SINDICATOS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "001351",
-      "001351"
     ],
     "disponible": true
   },
@@ -21039,6 +20244,7 @@
       "CONSUMO",
       "ECONOMIA",
       "MACROECONOMIA",
+      "MICROECONOMIA",
       "RENTA"
     ],
     "sede": "CENT 11",
@@ -21218,7 +20424,6 @@
     "isbn": "8420620300",
     "descripcion": "431 p.",
     "temas": [
-      "4",
       "DEMANDA",
       "ECONOMIA",
       "IMPUESTOS",
@@ -21427,9 +20632,7 @@
       "002418",
       "002418",
       "003572",
-      "003572",
-      "003573",
-      "003573"
+      "003572"
     ],
     "disponible": true
   },
@@ -22112,58 +21315,6 @@
     "disponible": true
   },
   {
-    "id": 823,
-    "titulo": "Comercialización",
-    "subtitulo": "un enfoque gerencial",
-    "autor": "McCarthy, Jerome E.",
-    "autores_secundarios": [],
-    "editorial": "El Ateneo",
-    "lugar": "Buenos Aires",
-    "anio": "1983",
-    "isbn": "950-02-3594-3",
-    "descripcion": "636 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "MARKETING",
-      "MERCADO",
-      "PLANIFICACION ESTRATEGICA",
-      "PRODUCTO",
-      "SERVICIOS",
-      "VENTAS"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "000028",
-      "000028"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 824,
-    "titulo": "Decisiones en comercialización",
-    "subtitulo": "teoría y técnica",
-    "autor": "Bogo, Héctor Mario",
-    "autores_secundarios": [],
-    "editorial": "Macchi-López",
-    "lugar": "Buenos Aires",
-    "anio": "1975",
-    "isbn": "",
-    "descripcion": "571 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "MARKETING",
-      "PLANIFICACION ESTRATEGICA",
-      "PRODUCTO",
-      "VENTAS"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "000319",
-      "000319"
-    ],
-    "disponible": true
-  },
-  {
     "id": 825,
     "titulo": "Evaluación de empresas y partes de empresa",
     "subtitulo": "",
@@ -22271,32 +21422,6 @@
     "disponible": true
   },
   {
-    "id": 829,
-    "titulo": "Introducción al control empresario",
-    "subtitulo": "en las posiciones operacional - comercial - económica y financiera",
-    "autor": "Gambetta, Oscar A.",
-    "autores_secundarios": [
-      "Gazzoli, Luis"
-    ],
-    "editorial": "Macchi",
-    "lugar": "Buenos Aires",
-    "anio": "1966",
-    "isbn": "",
-    "descripcion": "386 p.",
-    "temas": [
-      "ADMINISTRACION Y ORGANIZACION",
-      "CONTROL",
-      "EMPRESAS",
-      "VENTAS"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "000078",
-      "000078"
-    ],
-    "disponible": true
-  },
-  {
     "id": 830,
     "titulo": "El multiplan en la empresa",
     "subtitulo": "",
@@ -22320,33 +21445,6 @@
     "inventarios": [
       "001370",
       "001370"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 831,
-    "titulo": "La dirección de empresas en el proceso de comercialización",
-    "subtitulo": "",
-    "autor": "Pearce, Esmond",
-    "autores_secundarios": [
-      "Goligorsky, Eduardo"
-    ],
-    "editorial": "Contabilidad Moderna",
-    "lugar": "Buenos Aires",
-    "anio": "1973",
-    "isbn": "",
-    "descripcion": "264 p.",
-    "temas": [
-      "ADMINISTRACION DE EMPRESAS",
-      "ADMINISTRACION Y ORGANIZACION",
-      "MARKETING",
-      "MERCADO",
-      "PRODUCTIVIDAD"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "000058",
-      "000058"
     ],
     "disponible": true
   },
@@ -23961,9 +23059,7 @@
     "sede": "CENT 11",
     "inventarios": [
       "002700",
-      "002700",
-      "002701",
-      "002701"
+      "002700"
     ],
     "disponible": true
   },
@@ -23993,33 +23089,6 @@
     "inventarios": [
       "001737",
       "001737"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 891,
-    "titulo": "Los cultural studies",
-    "subtitulo": "hacia una domesticación del pensamiento salvaje",
-    "autor": "Mattelart, Armand",
-    "autores_secundarios": [
-      "Neveu, Erik"
-    ],
-    "editorial": "Universidad Nacional de La Plata",
-    "lugar": "La Plata",
-    "anio": "2002",
-    "isbn": "9503402409",
-    "descripcion": "92 p.",
-    "temas": [
-      "4",
-      "COMUNICACION",
-      "CULTURA",
-      "ETNOGRAFIA",
-      "GLOBALIZACION"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "001267",
-      "001267"
     ],
     "disponible": true
   },
@@ -24232,7 +23301,6 @@
     "subtitulo": "",
     "autor": "Berges, M.",
     "autores_secundarios": [
-      "1",
       "Berges, M.",
       "Pardos, P.",
       "Parra, E.",
@@ -24625,7 +23693,7 @@
     "editorial": "Prometeo",
     "lugar": "Buenos Aires",
     "anio": "2005",
-    "isbn": "987-574-038-1",
+    "isbn": "9875740381",
     "descripcion": "129 p.",
     "temas": [
       "CAPITALISMO",
@@ -24906,29 +23974,6 @@
     "disponible": true
   },
   {
-    "id": 924,
-    "titulo": "La arquitectura contemporánea en Francia",
-    "subtitulo": "",
-    "autor": "Piccinato, Giorgio",
-    "autores_secundarios": [],
-    "editorial": "Pomaire",
-    "lugar": "Barcelona",
-    "anio": "1969",
-    "isbn": "",
-    "descripcion": "213 p.",
-    "temas": [
-      "ARQUITECTURA",
-      "ARTE",
-      "PLANIFICACION URBANA"
-    ],
-    "sede": "CENT Nº 11",
-    "inventarios": [
-      "001416",
-      "001416"
-    ],
-    "disponible": true
-  },
-  {
     "id": 925,
     "titulo": "Las corrientes de la arquitectura contemporánea",
     "subtitulo": "",
@@ -25124,7 +24169,7 @@
       "CINE",
       "TELEVISION"
     ],
-    "sede": "CENT Nº 11",
+    "sede": "CENT 11",
     "inventarios": [
       "001162",
       "001162"
@@ -25245,33 +24290,6 @@
     "disponible": true
   },
   {
-    "id": 937,
-    "titulo": "Dictadura y contradicción",
-    "subtitulo": "racionalismo y razón en política",
-    "autor": "Kirkpatrick, Jeane J.",
-    "autores_secundarios": [
-      "Urbino, Rafael"
-    ],
-    "editorial": "Sudamericana",
-    "lugar": "Buenos Aires",
-    "anio": "1982",
-    "isbn": "9500701634",
-    "descripcion": "305 p.",
-    "temas": [
-      "DEMOCRACIA",
-      "DICTADURA",
-      "POLITICA",
-      "TEORIA POLITICA",
-      "TOTALITARISMO"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "000362",
-      "000362"
-    ],
-    "disponible": true
-  },
-  {
     "id": 938,
     "titulo": "El silenciero",
     "subtitulo": "",
@@ -25283,9 +24301,14 @@
     "isbn": "950558008X",
     "descripcion": "148 p.",
     "temas": [
+      "ALIENACION",
+      "EXISTENCIALISMO",
       "LITERATURA",
       "LITERATURA ARGENTINA",
-      "NOVELAS"
+      "NOVELA EXISTENCIAL",
+      "NOVELA PSICOLOGICA",
+      "NOVELAS",
+      "SOLEDAD"
     ],
     "sede": "CENT 11",
     "inventarios": [
@@ -25593,36 +24616,6 @@
     "disponible": true
   },
   {
-    "id": 949,
-    "titulo": "Enciclopedia atlas de enfermería",
-    "subtitulo": "la puericultura",
-    "autor": "Calera, Ana María",
-    "autores_secundarios": [
-      "Calera, Ana María"
-    ],
-    "editorial": "Jover",
-    "lugar": "Barcelona",
-    "anio": "1984",
-    "isbn": "8470931377",
-    "descripcion": "139 p.",
-    "temas": [
-      "ATLAS",
-      "EMBARAZO",
-      "ENCICLOPEDIAS",
-      "ENFERMERIA",
-      "FECUNDACION",
-      "MEDICINA Y SALUD",
-      "REFERENCIA",
-      "TECNICAS DE ENFERMERIA"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003186",
-      "003186"
-    ],
-    "disponible": true
-  },
-  {
     "id": 950,
     "titulo": "Enciclopedia atlas de enfermería",
     "subtitulo": "la puericultura",
@@ -25672,31 +24665,6 @@
     "inventarios": [
       "003188",
       "003188"
-    ],
-    "disponible": true
-  },
-  {
-    "id": 952,
-    "titulo": "Nueva enciclopedia visual Clarín",
-    "subtitulo": "Cuerpo humano",
-    "autor": "Parker, Steve",
-    "autores_secundarios": [
-      "Parker, Steve"
-    ],
-    "editorial": "Arte Gráfico",
-    "lugar": "Buenos Aires",
-    "anio": "2006",
-    "isbn": "9507828281",
-    "descripcion": "64 p.",
-    "temas": [
-      "ANATOMIA",
-      "CUERPO HUMANO",
-      "MEDICINA Y SALUD"
-    ],
-    "sede": "CENT 11",
-    "inventarios": [
-      "003189",
-      "003189"
     ],
     "disponible": true
   },
@@ -25878,8 +24846,6 @@
       "002000",
       "004703",
       "004703",
-      "004721",
-      "004721",
       "005544",
       "005544"
     ],
@@ -59348,14 +58314,14 @@
   },
   {
     "id": 2184,
-    "titulo": "Contabilidad Superior I",
+    "titulo": "Contabilidad Superior II",
     "subtitulo": "",
     "autor": "Fowler Newton, Enrique",
     "autores_secundarios": [],
     "editorial": "Macchi",
     "lugar": "Buenos Aires",
     "anio": "1995",
-    "isbn": "9505372353",
+    "isbn": "950537237X",
     "descripcion": "1203 p.",
     "temas": [
       "ADMINISTRACION Y ORGANIZACION",
